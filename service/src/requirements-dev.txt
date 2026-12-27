@@ -1,0 +1,8 @@
+-r requirements.txt
+pyflakes>=3.2,<4
+pytest>=8.3,<10
+numpy>=2,<3
+pytest-cov>=6,<8
+# Seguridad: los mismos que corre el CI
+pip-audit>=2.7,<3
+bandit>=1.8,<2

@@ -1,0 +1,303 @@
+{
+  "id": "flujoComprobante",
+  "name": "Comprobantes: carpeta de entrada → extractor → procesados / revisar",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Lima"
+  },
+  "nodes": [
+    {
+      "id": "a1b2c3d4-0001-4000-8000-000000000001",
+      "name": "Cada minuto",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0002-4000-8000-000000000002",
+      "name": "Leer archivos de entrada",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "/archivos/entrada/*.{pdf,png,jpg,jpeg,webp,PDF,PNG,JPG,JPEG,WEBP}",
+        "options": {}
+      }
+    },
+    {
+      "id": "a1b2c3d4-0003-4000-8000-000000000003",
+      "name": "Enviar al extractor",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ],
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "method": "POST",
+        "url": "http://api:8000/api/comprobantes",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "archivo",
+              "inputDataFieldName": "data"
+            }
+          ]
+        },
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 1,
+              "batchInterval": 0
+            }
+          },
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 300000
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0004-4000-8000-000000000004",
+      "name": "Decidir carpeta",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// VALIDADO o APROBADO → procesados · REVISAR o rechazado → revisar.\n// Duplicado: la API dice en qué estado quedó el que ya estaba cargado y se sigue la misma regla.\n// Sin respuesta de la API (caída o error 5xx): el archivo se queda en entrada y se reintenta el próximo minuto.\n// Sale UN solo ítem con todos los movimientos: \"Execute Command\" se ejecuta una vez por ejecución.\nconst origen = $('Leer archivos de entrada').all();\nconst comillas = (s) => \"'\" + String(s).replace(/'/g, \"'\\\\''\") + \"'\";\nconst archivos = [];\nitems.forEach((item, i) => {\n  const archivo = origen[i].binary.data.fileName;\n  const status = item.json.statusCode;\n  // Los errores llegan como application/problem+json: según el caso n8n los deja en body o en data (texto).\n  let cuerpo = item.json.body ?? item.json.data ?? {};\n  if (typeof cuerpo === 'string') { try { cuerpo = JSON.parse(cuerpo); } catch { cuerpo = {}; } }\n  if (!status || status >= 500) return;\n  let destino, estado;\n  if (status === 201) { estado = cuerpo.data.estado; destino = estado === 'VALIDADO' ? 'procesados' : 'revisar'; }\n  else if (status === 409 && (cuerpo.type || '').endsWith('#comprobante-duplicado')) { estado = 'DUPLICADO ' + cuerpo.data.estado; destino = ['VALIDADO', 'APROBADO'].includes(cuerpo.data.estado) ? 'procesados' : 'revisar'; }\n  else { estado = 'RECHAZADO'; destino = 'revisar'; }\n  const id = cuerpo.data ? (cuerpo.data.id || cuerpo.data.id_comprobante || null) : null;\n  archivos.push({ archivo, estado, destino, id, mensaje: cuerpo.message || '' });\n});\nif (!archivos.length) return [];\n// El destino lleva delante el id del comprobante: dos archivos distintos con el mismo nombre no se pisan (si el id\n// se repite es un duplicado, mismo contenido). Sin id (rechazado), la fecha y hora.\nconst marca = new Date().toISOString().replace(/[-:]/g, '').replace('T', '-').slice(0, 15);\narchivos.forEach((a) => { a.nombre_destino = (a.id ? a.id : marca) + '-' + a.archivo; });\n// cp + rm en lugar de mv: entre carpetas montadas, mv avisa que no puede conservar el dueño del archivo.\nconst comando = archivos.map((a) => {\n  const origenRuta = comillas('/archivos/entrada/' + a.archivo);\n  return `cp -f -- ${origenRuta} ${comillas('/archivos/' + a.destino + '/' + a.nombre_destino)} && rm -f -- ${origenRuta}`;\n}).join(' ; ');\nreturn [{ json: { archivos, comando } }];"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0005-4000-8000-000000000005",
+      "name": "Mover archivo",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "command": "={{ $json.comando }}"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0006-4000-8000-000000000006",
+      "name": "Descargar resumen CSV",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1100,
+        0
+      ],
+      "executeOnce": true,
+      "parameters": {
+        "url": "http://api:8000/api/comprobantes/exportar",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file",
+              "outputPropertyName": "data"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0007-4000-8000-000000000007",
+      "name": "Leer CSV",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "operation": "csv",
+        "binaryPropertyName": "data",
+        "options": {
+          "headerRow": true
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// El CSV de la API trae BOM (para que Excel lo abra con tildes) y celdas vacías.\n// Se quitan el BOM de la primera columna y se fija el orden de columnas en todas las filas.\nconst columnas = ['id', 'estado', 'tipo', 'serie', 'numero', 'fecha_emision', 'fecha_vencimiento', 'emisor_ruc',\n  'emisor_razon_social', 'cliente_documento', 'cliente_nombre', 'moneda', 'op_gravada', 'igv', 'total',\n  'observaciones', 'archivo'];\nreturn items.map((item) => {\n  const limpio = {};\n  for (const [k, v] of Object.entries(item.json)) limpio[k.replace(/^\\uFEFF/, '')] = v;\n  const fila = {};\n  for (const c of columnas) fila[c] = limpio[c] ?? '';\n  return { json: fila };\n});"
+      },
+      "id": "a1b2c3d4-0010-4000-8000-000000000010",
+      "name": "Ordenar columnas",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        0
+      ]
+    },
+    {
+      "id": "a1b2c3d4-0008-4000-8000-000000000008",
+      "name": "Convertir a Excel",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1760,
+        0
+      ],
+      "parameters": {
+        "operation": "xlsx",
+        "binaryPropertyName": "data",
+        "options": {
+          "sheetName": "Comprobantes",
+          "fileName": "comprobantes.xlsx"
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0009-4000-8000-000000000009",
+      "name": "Guardar Excel",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        1980,
+        0
+      ],
+      "parameters": {
+        "operation": "write",
+        "fileName": "/archivos/salida/comprobantes.xlsx",
+        "dataPropertyName": "data",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Cada minuto": {
+      "main": [
+        [
+          {
+            "node": "Leer archivos de entrada",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer archivos de entrada": {
+      "main": [
+        [
+          {
+            "node": "Enviar al extractor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar al extractor": {
+      "main": [
+        [
+          {
+            "node": "Decidir carpeta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decidir carpeta": {
+      "main": [
+        [
+          {
+            "node": "Mover archivo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mover archivo": {
+      "main": [
+        [
+          {
+            "node": "Descargar resumen CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Descargar resumen CSV": {
+      "main": [
+        [
+          {
+            "node": "Leer CSV",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer CSV": {
+      "main": [
+        [
+          {
+            "node": "Ordenar columnas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convertir a Excel": {
+      "main": [
+        [
+          {
+            "node": "Guardar Excel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ordenar columnas": {
+      "main": [
+        [
+          {
+            "node": "Convertir a Excel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {}
+}

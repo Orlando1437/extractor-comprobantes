@@ -1,0 +1,3887 @@
+{
+  "fecha": "2026-12-26T04:50:56",
+  "modelo": "qwen2.5vl:7b",
+  "conjunto": "ajuste",
+  "etiqueta": "v4 segunda lectura con qwen3-vl",
+  "segunda_lectura": "qwen3-vl:8b-instruct",
+  "variables": {},
+  "resumen": {
+    "docs": 60,
+    "precision_campos": 0.999,
+    "docs_exactos": 0.9667,
+    "automatizados": 0.75,
+    "errores_silenciosos": 0,
+    "confiabilidad_validados": 1.0,
+    "falsas_alarmas": 3,
+    "inconsistentes_detectados": "10/10",
+    "errores_api": 0,
+    "por_nivel": {
+      "limpia": {
+        "docs": 24,
+        "campos": 0.9986,
+        "exactos": 0.9583
+      },
+      "escaneada": {
+        "docs": 25,
+        "campos": 1.0,
+        "exactos": 1.0
+      },
+      "foto": {
+        "docs": 11,
+        "campos": 0.9971,
+        "exactos": 0.9091
+      }
+    },
+    "campos_con_mas_errores": {
+      "descripcion": 2
+    },
+    "segundos_p50": 18.12,
+    "segundos_p95": 31.84
+  },
+  "filas": [
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 49.98,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "00062809",
+        "fecha_emision": "2026-10-16",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20932081963",
+        "emisor_razon_social": "Servicios Paracas S.R.L.",
+        "cliente_documento": "10879730916",
+        "cliente_nombre": "FLORES MENDOZA JORGE",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 20.0,
+            "valor_unitario": 81.09,
+            "importe": 1621.8
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 20.0,
+            "valor_unitario": 630.41,
+            "importe": 12608.2
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 2.0,
+            "valor_unitario": 467.55,
+            "importe": 935.1
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 1.0,
+            "valor_unitario": 234.89,
+            "importe": 234.89
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 3.0,
+            "valor_unitario": 9.15,
+            "importe": 27.45
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 4.0,
+            "valor_unitario": 397.1,
+            "importe": 1588.4
+          },
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 1795.62,
+            "importe": 1795.62
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 4.0,
+            "valor_unitario": 180.84,
+            "importe": 723.36
+          }
+        ],
+        "op_gravada": 19534.82,
+        "igv": 3516.27,
+        "total": 23051.09
+      },
+      "lecturas": 2,
+      "id": "C0001",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": true,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 33.52,
+      "observaciones": [
+        "lecturas-distintas"
+      ],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "00098548",
+        "fecha_emision": "2026-01-23",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20452059976",
+        "emisor_razon_social": "Soluciones Titicaca S.R.L.",
+        "cliente_documento": "40029787",
+        "cliente_nombre": "Miguel Rojas Mendoza",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 25.0,
+            "valor_unitario": 13.57,
+            "importe": 339.25
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 5.0,
+            "valor_unitario": 152.98,
+            "importe": 764.9
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 4.0,
+            "valor_unitario": 529.1,
+            "importe": 2116.4
+          },
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 1.0,
+            "valor_unitario": 36.4,
+            "importe": 36.4
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 3.0,
+            "valor_unitario": 67.73,
+            "importe": 203.19
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 1.0,
+            "valor_unitario": 27.89,
+            "importe": 27.89
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 1.0,
+            "valor_unitario": 450.11,
+            "importe": 450.11
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 10.0,
+            "valor_unitario": 155.25,
+            "importe": 1552.5
+          }
+        ],
+        "op_gravada": 5490.64,
+        "igv": 988.32,
+        "total": 6478.96
+      },
+      "lecturas": 2,
+      "id": "C0002",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 8.87,
+      "observaciones": [
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "98922",
+        "fecha_emision": "2026-08-20",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20028382228",
+        "emisor_razon_social": "Logística Huascarán E.I.R.L.",
+        "cliente_documento": "20016105504",
+        "cliente_nombre": "Distribuidora Andina del Norte S.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 10.0,
+            "valor_unitario": 156.59,
+            "importe": 1565.9
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 10.0,
+            "valor_unitario": 725.4,
+            "importe": 7254.0
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 10.0,
+            "valor_unitario": 46.87,
+            "importe": 468.7
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 12.0,
+            "valor_unitario": 133.98,
+            "importe": 1607.76
+          },
+          {
+            "descripcion": "Pizarra acrílica 120x80",
+            "cantidad": 1.0,
+            "valor_unitario": 153.23,
+            "importe": 153.23
+          }
+        ],
+        "op_gravada": 11049.59,
+        "igv": 1988.93,
+        "total": 13039.52
+      },
+      "lecturas": 1,
+      "id": "C0003",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.48,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "0066405",
+        "fecha_emision": "2026-02-24",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20914524416",
+        "emisor_razon_social": "Ferretería El Misti S.R.L.",
+        "cliente_documento": "87718841",
+        "cliente_nombre": "Luis Rojas Quispe",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 3.0,
+            "valor_unitario": 18.33,
+            "importe": 54.99
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 1.0,
+            "valor_unitario": 207.74,
+            "importe": 207.74
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 6.0,
+            "valor_unitario": 130.15,
+            "importe": 780.9
+          },
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 10.0,
+            "valor_unitario": 6.59,
+            "importe": 65.9
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 12.0,
+            "valor_unitario": 10.52,
+            "importe": 126.24
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 25.0,
+            "valor_unitario": 5.78,
+            "importe": 144.5
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 1.0,
+            "valor_unitario": 61.94,
+            "importe": 61.94
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 25.0,
+            "valor_unitario": 31.78,
+            "importe": 794.5
+          }
+        ],
+        "op_gravada": 2236.71,
+        "igv": 402.61,
+        "total": 2639.32
+      },
+      "lecturas": 2,
+      "id": "C0004",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 15.37,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "94592",
+        "fecha_emision": "2026-01-29",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20102859406",
+        "emisor_razon_social": "Librería Vallejo S.R.L.",
+        "cliente_documento": "10906593977",
+        "cliente_nombre": "TORRES SALAZAR JORGE",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 20.0,
+            "valor_unitario": 167.06,
+            "importe": 3341.2
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 2.0,
+            "valor_unitario": 33.3,
+            "importe": 66.6
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 20.0,
+            "valor_unitario": 411.24,
+            "importe": 8224.8
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 2.0,
+            "valor_unitario": 121.43,
+            "importe": 242.86
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 10.0,
+            "valor_unitario": 102.24,
+            "importe": 1022.4
+          }
+        ],
+        "op_gravada": 12897.86,
+        "igv": 2321.61,
+        "total": 15219.47
+      },
+      "lecturas": 2,
+      "id": "C0005",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 18.23,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B002",
+        "numero": "45048",
+        "fecha_emision": "2026-05-22",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20577879436",
+        "emisor_razon_social": "Servicios Paracas S.A.C.",
+        "cliente_documento": "87645291",
+        "cliente_nombre": "Carmen Castillo Quispe",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 3.0,
+            "valor_unitario": 479.82,
+            "importe": 1439.46
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 12.0,
+            "valor_unitario": 93.69,
+            "importe": 1124.28
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 1.0,
+            "valor_unitario": 27.52,
+            "importe": 27.52
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 20.0,
+            "valor_unitario": 179.66,
+            "importe": 3593.2
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 20.0,
+            "valor_unitario": 108.09,
+            "importe": 2161.8
+          }
+        ],
+        "op_gravada": 8346.26,
+        "igv": 1502.33,
+        "total": 9848.59
+      },
+      "lecturas": 2,
+      "id": "C0006",
+      "nivel": "foto",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 10.03,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "00008337",
+        "fecha_emision": "2026-07-11",
+        "fecha_vencimiento": "2026-08-10",
+        "emisor_ruc": "20993215717",
+        "emisor_razon_social": "Logística Huascarán S.A.C.",
+        "cliente_documento": "20265844091",
+        "cliente_nombre": "Grupo Ucayali E.I.R.L.",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 2.0,
+            "valor_unitario": 12.59,
+            "importe": 25.18
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 10.0,
+            "valor_unitario": 8.6,
+            "importe": 86.0
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 3.0,
+            "valor_unitario": 101.48,
+            "importe": 304.44
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 20.0,
+            "valor_unitario": 5.16,
+            "importe": 103.2
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 3.0,
+            "valor_unitario": 49.05,
+            "importe": 147.15
+          }
+        ],
+        "op_gravada": 665.97,
+        "igv": 120.87,
+        "total": 785.84
+      },
+      "lecturas": 1,
+      "id": "C0007",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 18.89,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "0034554",
+        "fecha_emision": "2026-08-16",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20435281444",
+        "emisor_razon_social": "Ferretería El Misti S.A.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 4.0,
+            "valor_unitario": 291.16,
+            "importe": 1164.64
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 25.0,
+            "valor_unitario": 19.41,
+            "importe": 485.25
+          },
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 25.0,
+            "valor_unitario": 40.98,
+            "importe": 1024.5
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 25.0,
+            "valor_unitario": 762.63,
+            "importe": 19065.75
+          },
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 1.0,
+            "valor_unitario": 75.33,
+            "importe": 75.33
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 4.0,
+            "valor_unitario": 94.09,
+            "importe": 376.36
+          }
+        ],
+        "op_gravada": 22191.83,
+        "igv": 3994.53,
+        "total": 26186.36
+      },
+      "lecturas": 2,
+      "id": "C0008",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 22.48,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B002",
+        "numero": "00054990",
+        "fecha_emision": "2026-05-19",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20883755554",
+        "emisor_razon_social": "Ópticas Caral S.A.",
+        "cliente_documento": "06204842",
+        "cliente_nombre": "Miguel Ramírez Salazar",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 1.0,
+            "valor_unitario": 140.18,
+            "importe": 140.18
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 6.0,
+            "valor_unitario": 596.76,
+            "importe": 3580.56
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 1.0,
+            "valor_unitario": 25.78,
+            "importe": 25.78
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 6.0,
+            "valor_unitario": 121.52,
+            "importe": 729.12
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 1.0,
+            "valor_unitario": 471.79,
+            "importe": 471.79
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 5.0,
+            "valor_unitario": 38.41,
+            "importe": 192.05
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 20.0,
+            "valor_unitario": 7.79,
+            "importe": 155.8
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 20.0,
+            "valor_unitario": 71.74,
+            "importe": 1434.8
+          }
+        ],
+        "op_gravada": 6730.08,
+        "igv": 1211.41,
+        "total": 7941.49
+      },
+      "lecturas": 2,
+      "id": "C0009",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 19.6,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "00017919",
+        "fecha_emision": "2026-09-08",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20556898325",
+        "emisor_razon_social": "Ferretería El Misti E.I.R.L.",
+        "cliente_documento": "10061884799",
+        "cliente_nombre": "FLORES NÚÑEZ ELENA",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 1.0,
+            "valor_unitario": 42.4,
+            "importe": 42.4
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 25.0,
+            "valor_unitario": 156.39,
+            "importe": 3909.75
+          },
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 12.0,
+            "valor_unitario": 12.94,
+            "importe": 155.28
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 1.0,
+            "valor_unitario": 17.89,
+            "importe": 17.89
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 4.0,
+            "valor_unitario": 84.45,
+            "importe": 337.8
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 6.0,
+            "valor_unitario": 7.31,
+            "importe": 43.86
+          }
+        ],
+        "op_gravada": 4506.98,
+        "igv": 811.26,
+        "total": 5318.24
+      },
+      "lecturas": 2,
+      "id": "C0010",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 19.36,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "0031605",
+        "fecha_emision": "2026-03-29",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20352866751",
+        "emisor_razon_social": "Suministros Chavín S.R.L.",
+        "cliente_documento": "20202269789",
+        "cliente_nombre": "Distribuidora Andina del Norte S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 3.0,
+            "valor_unitario": 19.81,
+            "importe": 59.43
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 5.0,
+            "valor_unitario": 12.25,
+            "importe": 61.25
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 3.0,
+            "valor_unitario": 130.32,
+            "importe": 390.96
+          },
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 3.0,
+            "valor_unitario": 100.54,
+            "importe": 301.62
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 6.0,
+            "valor_unitario": 236.1,
+            "importe": 1416.6
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 4.0,
+            "valor_unitario": 22.59,
+            "importe": 90.36
+          }
+        ],
+        "op_gravada": 2320.22,
+        "igv": 417.64,
+        "total": 2737.86
+      },
+      "lecturas": 2,
+      "id": "C0011",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.87,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "00002880",
+        "fecha_emision": "2026-10-04",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20520161288",
+        "emisor_razon_social": "Electrónica Machu Picchu E.I.R.L.",
+        "cliente_documento": "36360824",
+        "cliente_nombre": "Rosa Gutiérrez Chávez",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 6.0,
+            "valor_unitario": 15.56,
+            "importe": 93.36
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 5.0,
+            "valor_unitario": 105.29,
+            "importe": 526.45
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 20.0,
+            "valor_unitario": 11.03,
+            "importe": 220.6
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 25.0,
+            "valor_unitario": 263.52,
+            "importe": 6588.0
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 5.0,
+            "valor_unitario": 112.17,
+            "importe": 560.85
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 2.0,
+            "valor_unitario": 14.53,
+            "importe": 29.06
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 10.0,
+            "valor_unitario": 27.72,
+            "importe": 277.2
+          },
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 10.0,
+            "valor_unitario": 1352.32,
+            "importe": 13523.2
+          }
+        ],
+        "op_gravada": 21818.72,
+        "igv": 3927.37,
+        "total": 25746.09
+      },
+      "lecturas": 2,
+      "id": "C0012",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [
+        {
+          "campo": "items.5.descripcion",
+          "esperado": "Papel bond A4 75 g (millar)",
+          "obtenido": "Papel bond A4 75 g (milar)"
+        }
+      ],
+      "campos": 45,
+      "campos_ok": 44,
+      "exacto": false,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.76,
+      "observaciones": [
+        "lecturas-distintas"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "00054515",
+        "fecha_emision": "2026-02-24",
+        "fecha_vencimiento": "2026-03-26",
+        "emisor_ruc": "20042845141",
+        "emisor_razon_social": "Servicios Paracas S.R.L.",
+        "cliente_documento": "20856073921",
+        "cliente_nombre": "Agroindustrias Moche E.I.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Pizarra acrílica 120x80",
+            "cantidad": 20.0,
+            "valor_unitario": 125.79,
+            "importe": 2515.8
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 25.0,
+            "valor_unitario": 118.15,
+            "importe": 2953.75
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 6.0,
+            "valor_unitario": 98.25,
+            "importe": 589.5
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 20.0,
+            "valor_unitario": 21.29,
+            "importe": 425.8
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (milar)",
+            "cantidad": 10.0,
+            "valor_unitario": 30.17,
+            "importe": 301.7
+          },
+          {
+            "descripcion": "Laptop 14 pulgadas i5",
+            "cantidad": 6.0,
+            "valor_unitario": 2319.9,
+            "importe": 13919.4
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 25.0,
+            "valor_unitario": 368.89,
+            "importe": 9222.25
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 6.0,
+            "valor_unitario": 43.61,
+            "importe": 261.66
+          }
+        ],
+        "op_gravada": 30189.86,
+        "igv": 5434.17,
+        "total": 35624.03
+      },
+      "lecturas": 2,
+      "id": "C0013",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 41,
+      "campos_ok": 41,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.96,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "00090891",
+        "fecha_emision": "2026-08-31",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20278120610",
+        "emisor_razon_social": "Importaciones Kuélap S.A.C.",
+        "cliente_documento": "10828898375",
+        "cliente_nombre": "NÚÑEZ QUISPE ELENA",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 6.0,
+            "valor_unitario": 70.72,
+            "importe": 424.32
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 1.0,
+            "valor_unitario": 19.82,
+            "importe": 19.82
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 6.0,
+            "valor_unitario": 667.91,
+            "importe": 4007.46
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 2.0,
+            "valor_unitario": 138.69,
+            "importe": 277.38
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 5.0,
+            "valor_unitario": 19.29,
+            "importe": 96.45
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 1.0,
+            "valor_unitario": 486.52,
+            "importe": 486.52
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 10.0,
+            "valor_unitario": 237.34,
+            "importe": 2373.4
+          }
+        ],
+        "op_gravada": 7685.35,
+        "igv": 1383.36,
+        "total": 9068.71
+      },
+      "lecturas": 2,
+      "id": "C0014",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 15.2,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B002",
+        "numero": "00019351",
+        "fecha_emision": "2026-06-09",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20407942605",
+        "emisor_razon_social": "Ferretería El Misti S.A.C.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Laptop 14 pulgadas i5",
+            "cantidad": 1.0,
+            "valor_unitario": 2536.78,
+            "importe": 2536.78
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 25.0,
+            "valor_unitario": 173.02,
+            "importe": 4325.5
+          },
+          {
+            "descripcion": "Pizarra acrílica 120x80",
+            "cantidad": 1.0,
+            "valor_unitario": 131.48,
+            "importe": 131.48
+          }
+        ],
+        "op_gravada": 6993.76,
+        "igv": 1258.88,
+        "total": 8252.64
+      },
+      "lecturas": 2,
+      "id": "C0015",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 17.45,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "00039587",
+        "fecha_emision": "2026-09-18",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20342692762",
+        "emisor_razon_social": "Ferretería El Misti S.A.",
+        "cliente_documento": "20967452191",
+        "cliente_nombre": "Muebles Colca S.A.C.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Laptop 14 pulgadas i5",
+            "cantidad": 3.0,
+            "valor_unitario": 2398.58,
+            "importe": 7195.74
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 2.0,
+            "valor_unitario": 122.37,
+            "importe": 244.74
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 12.0,
+            "valor_unitario": 183.52,
+            "importe": 2202.24
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 10.0,
+            "valor_unitario": 572.58,
+            "importe": 5725.8
+          },
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 20.0,
+            "valor_unitario": 61.09,
+            "importe": 1221.8
+          }
+        ],
+        "op_gravada": 16590.32,
+        "igv": 2986.26,
+        "total": 19576.58
+      },
+      "lecturas": 2,
+      "id": "C0016",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 41,
+      "campos_ok": 41,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.68,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "008693",
+        "fecha_emision": "2026-02-19",
+        "fecha_vencimiento": "2026-04-20",
+        "emisor_ruc": "20113875926",
+        "emisor_razon_social": "Papelera Amazónica S.R.L.",
+        "cliente_documento": "10306866953",
+        "cliente_nombre": "NÚÑEZ PAREDES LUIS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 5.0,
+            "valor_unitario": 339.73,
+            "importe": 1698.65
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 1.0,
+            "valor_unitario": 64.84,
+            "importe": 64.84
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 3.0,
+            "valor_unitario": 18.44,
+            "importe": 55.32
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 32.6,
+            "importe": 32.6
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 1.0,
+            "valor_unitario": 530.39,
+            "importe": 530.39
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 12.0,
+            "valor_unitario": 491.53,
+            "importe": 5898.36
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 4.0,
+            "valor_unitario": 28.23,
+            "importe": 112.92
+          }
+        ],
+        "op_gravada": 8393.08,
+        "igv": 1510.75,
+        "total": 9903.83
+      },
+      "lecturas": 2,
+      "id": "C0017",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 26.55,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "47828",
+        "fecha_emision": "2026-04-26",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20619945698",
+        "emisor_razon_social": "Química Sipán S.A.C.",
+        "cliente_documento": "51062614",
+        "cliente_nombre": "Hugo Castillo Castillo",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 1.0,
+            "valor_unitario": 389.88,
+            "importe": 389.88
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 2.0,
+            "valor_unitario": 47.16,
+            "importe": 94.32
+          }
+        ],
+        "op_gravada": 484.2,
+        "igv": 87.16,
+        "total": 571.36
+      },
+      "lecturas": 2,
+      "id": "C0018",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.48,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "00001314",
+        "fecha_emision": "2026-09-03",
+        "fecha_vencimiento": "2026-09-18",
+        "emisor_ruc": "20488015649",
+        "emisor_razon_social": "Grupo Ucayali S.R.L.",
+        "cliente_documento": "20584441934",
+        "cliente_nombre": "Distribuidora Andina del Norte E.I.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Laptop 14 pulgadas i5",
+            "cantidad": 12.0,
+            "valor_unitario": 2863.75,
+            "importe": 34365.0
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 10.0,
+            "valor_unitario": 649.46,
+            "importe": 6494.6
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 3.0,
+            "valor_unitario": 87.16,
+            "importe": 261.48
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 25.0,
+            "valor_unitario": 69.19,
+            "importe": 1729.75
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 10.0,
+            "valor_unitario": 60.19,
+            "importe": 601.9
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 25.0,
+            "valor_unitario": 153.78,
+            "importe": 3844.5
+          }
+        ],
+        "op_gravada": 47297.23,
+        "igv": 8513.5,
+        "total": 55810.73
+      },
+      "lecturas": 2,
+      "id": "C0019",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [
+        {
+          "campo": "items.3.descripcion",
+          "esperado": "Papel bond A4 75 g (millar)",
+          "obtenido": "Papel bond A4 75 g (milar)"
+        }
+      ],
+      "campos": 45,
+      "campos_ok": 44,
+      "exacto": false,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.99,
+      "observaciones": [
+        "lecturas-distintas"
+      ],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "00026943",
+        "fecha_emision": "2026-03-19",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20401376152",
+        "emisor_razon_social": "Tecnología Nazca S.A.C.",
+        "cliente_documento": "16311119",
+        "cliente_nombre": "Hugo Gutiérrez Torres",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 2.0,
+            "valor_unitario": 45.72,
+            "importe": 91.44
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 2.0,
+            "valor_unitario": 41.97,
+            "importe": 83.94
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (milar)",
+            "cantidad": 10.0,
+            "valor_unitario": 23.56,
+            "importe": 235.6
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 1.0,
+            "valor_unitario": 27.97,
+            "importe": 27.97
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 5.0,
+            "valor_unitario": 348.49,
+            "importe": 1742.45
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 25.0,
+            "valor_unitario": 210.18,
+            "importe": 5254.5
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 25.0,
+            "valor_unitario": 94.17,
+            "importe": 2354.25
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 2.0,
+            "valor_unitario": 175.6,
+            "importe": 351.2
+          }
+        ],
+        "op_gravada": 10141.35,
+        "igv": 1825.44,
+        "total": 11966.79
+      },
+      "lecturas": 2,
+      "id": "C0020",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 18.86,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "00035160",
+        "fecha_emision": "2026-03-19",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20134146177",
+        "emisor_razon_social": "Muebles Colca S.A.C.",
+        "cliente_documento": "10378522230",
+        "cliente_nombre": "CASTILLO MENDOZA SOFÍA",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Pizarra acrílica 120x80",
+            "cantidad": 2.0,
+            "valor_unitario": 249.21,
+            "importe": 498.42
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 5.0,
+            "valor_unitario": 38.88,
+            "importe": 194.4
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 10.0,
+            "valor_unitario": 159.34,
+            "importe": 1593.4
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 6.0,
+            "valor_unitario": 282.48,
+            "importe": 1694.88
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 20.0,
+            "valor_unitario": 393.18,
+            "importe": 7863.6
+          }
+        ],
+        "op_gravada": 11844.7,
+        "igv": 2132.05,
+        "total": 13976.75
+      },
+      "lecturas": 2,
+      "id": "C0021",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 22.78,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "00027212",
+        "fecha_emision": "2026-11-27",
+        "fecha_vencimiento": "2026-12-12",
+        "emisor_ruc": "20108752620",
+        "emisor_razon_social": "Tecnología Nazca S.A.",
+        "cliente_documento": "20865893052",
+        "cliente_nombre": "Textiles Paracas S.R.L.",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Laptop 14 pulgadas i5",
+            "cantidad": 6.0,
+            "valor_unitario": 1010.09,
+            "importe": 6060.54
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 25.0,
+            "valor_unitario": 88.3,
+            "importe": 2207.5
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 12.0,
+            "valor_unitario": 29.82,
+            "importe": 357.84
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 4.0,
+            "valor_unitario": 16.78,
+            "importe": 67.12
+          },
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 12.0,
+            "valor_unitario": 23.43,
+            "importe": 281.16
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 1.0,
+            "valor_unitario": 242.62,
+            "importe": 242.62
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 4.0,
+            "valor_unitario": 62.74,
+            "importe": 250.96
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 1.0,
+            "valor_unitario": 103.55,
+            "importe": 103.55
+          }
+        ],
+        "op_gravada": 9571.29,
+        "igv": 1722.83,
+        "total": 11294.12
+      },
+      "lecturas": 2,
+      "id": "C0022",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 14.56,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "0090973",
+        "fecha_emision": "2026-05-29",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20047516880",
+        "emisor_razon_social": "Muebles Colca S.A.C.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 2.0,
+            "valor_unitario": 35.82,
+            "importe": 71.64
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 2.0,
+            "valor_unitario": 134.67,
+            "importe": 269.34
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 5.0,
+            "valor_unitario": 21.5,
+            "importe": 107.5
+          }
+        ],
+        "op_gravada": 448.48,
+        "igv": 80.73,
+        "total": 529.21
+      },
+      "lecturas": 2,
+      "id": "C0023",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 14.17,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "00048530",
+        "fecha_emision": "2026-11-13",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20080100052",
+        "emisor_razon_social": "Textiles Paracas S.A.",
+        "cliente_documento": "20494042941",
+        "cliente_nombre": "Química Sipán S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 1.0,
+            "valor_unitario": 109.25,
+            "importe": 109.25
+          },
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 4.0,
+            "valor_unitario": 15.26,
+            "importe": 61.04
+          }
+        ],
+        "op_gravada": 170.29,
+        "igv": 30.65,
+        "total": 200.94
+      },
+      "lecturas": 2,
+      "id": "C0024",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 6.77,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "00067071",
+        "fecha_emision": "2026-05-06",
+        "fecha_vencimiento": "2026-06-20",
+        "emisor_ruc": "20030042639",
+        "emisor_razon_social": "Química Sipán E.I.R.L.",
+        "cliente_documento": "20057030489",
+        "cliente_nombre": "Logística Huascarán S.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 4.0,
+            "valor_unitario": 534.1,
+            "importe": 2136.4
+          },
+          {
+            "descripcion": "Laptop 14 pulgadas i5",
+            "cantidad": 2.0,
+            "valor_unitario": 2821.27,
+            "importe": 5642.54
+          }
+        ],
+        "op_gravada": 7778.94,
+        "igv": 1401.21,
+        "total": 9179.15
+      },
+      "lecturas": 1,
+      "id": "C0025",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 29,
+      "campos_ok": 29,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": true,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 30.53,
+      "observaciones": [
+        "lecturas-distintas"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "3035",
+        "fecha_emision": "2026-09-08",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20548506639",
+        "emisor_razon_social": "Química Sipán S.A.C.",
+        "cliente_documento": "20792992391",
+        "cliente_nombre": "Logística Huascarán S.A.C.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 5.0,
+            "valor_unitario": 560.55,
+            "importe": 2802.75
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 6.0,
+            "valor_unitario": 107.76,
+            "importe": 646.56
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 6.0,
+            "valor_unitario": 129.95,
+            "importe": 779.7
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 10.0,
+            "valor_unitario": 26.92,
+            "importe": 269.2
+          }
+        ],
+        "op_gravada": 4498.21,
+        "igv": 809.68,
+        "total": 5307.89
+      },
+      "lecturas": 2,
+      "id": "C0026",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 15.77,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "77065",
+        "fecha_emision": "2026-09-24",
+        "fecha_vencimiento": "2026-10-09",
+        "emisor_ruc": "20517801331",
+        "emisor_razon_social": "Logística Huascarán E.I.R.L.",
+        "cliente_documento": "10092082429",
+        "cliente_nombre": "SALAZAR HUAMÁN LUCÍA",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 2.0,
+            "valor_unitario": 250.9,
+            "importe": 501.8
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 25.0,
+            "valor_unitario": 50.77,
+            "importe": 1269.25
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 1.0,
+            "valor_unitario": 18.11,
+            "importe": 18.11
+          }
+        ],
+        "op_gravada": 1789.16,
+        "igv": 322.05,
+        "total": 2111.21
+      },
+      "lecturas": 2,
+      "id": "C0027",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 41,
+      "campos_ok": 41,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 21.29,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "0009312",
+        "fecha_emision": "2026-09-06",
+        "fecha_vencimiento": "2026-09-21",
+        "emisor_ruc": "20243351651",
+        "emisor_razon_social": "Agroindustrias Moche S.R.L.",
+        "cliente_documento": "10082196124",
+        "cliente_nombre": "FLORES ROJAS ELENA",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 6.0,
+            "valor_unitario": 24.63,
+            "importe": 147.78
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 10.0,
+            "valor_unitario": 44.84,
+            "importe": 448.4
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 2.0,
+            "valor_unitario": 27.83,
+            "importe": 55.66
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 2.0,
+            "valor_unitario": 7.7,
+            "importe": 15.4
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 3.0,
+            "valor_unitario": 5.65,
+            "importe": 16.95
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 20.0,
+            "valor_unitario": 4.26,
+            "importe": 85.2
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 20.0,
+            "valor_unitario": 151.56,
+            "importe": 3031.2
+          }
+        ],
+        "op_gravada": 3800.59,
+        "igv": 684.11,
+        "total": 4484.7
+      },
+      "lecturas": 2,
+      "id": "C0028",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 23.0,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "0096651",
+        "fecha_emision": "2026-07-26",
+        "fecha_vencimiento": "2026-08-25",
+        "emisor_ruc": "20122238637",
+        "emisor_razon_social": "Suministros Chavín E.I.R.L.",
+        "cliente_documento": "20021520510",
+        "cliente_nombre": "Inversiones Huáscar S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 2330.83,
+            "importe": 2330.83
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 2.0,
+            "valor_unitario": 41.96,
+            "importe": 83.92
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 6.0,
+            "valor_unitario": 6.2,
+            "importe": 37.2
+          }
+        ],
+        "op_gravada": 2451.95,
+        "igv": 441.35,
+        "total": 2893.3
+      },
+      "lecturas": 2,
+      "id": "C0029",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 41,
+      "campos_ok": 41,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 31.79,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "00060900",
+        "fecha_emision": "2026-09-05",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20996444695",
+        "emisor_razon_social": "Ferretería El Misti E.I.R.L.",
+        "cliente_documento": "76412974",
+        "cliente_nombre": "Rosa Gutiérrez Salazar",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 4.0,
+            "valor_unitario": 117.94,
+            "importe": 471.76
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 3.0,
+            "valor_unitario": 5.19,
+            "importe": 15.57
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 3.0,
+            "valor_unitario": 173.82,
+            "importe": 521.46
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 10.0,
+            "valor_unitario": 25.63,
+            "importe": 256.3
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 4.0,
+            "valor_unitario": 441.88,
+            "importe": 1767.52
+          },
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 2.0,
+            "valor_unitario": 1484.66,
+            "importe": 2969.32
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 25.0,
+            "valor_unitario": 85.81,
+            "importe": 2145.25
+          }
+        ],
+        "op_gravada": 8147.18,
+        "igv": 1466.49,
+        "total": 9613.67
+      },
+      "lecturas": 2,
+      "id": "C0030",
+      "nivel": "foto",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 10.68,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B002",
+        "numero": "00016748",
+        "fecha_emision": "2026-09-18",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20070169291",
+        "emisor_razon_social": "Textiles Paracas S.R.L.",
+        "cliente_documento": "20987695",
+        "cliente_nombre": "Luis Gutiérrez Gutiérrez",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 75.6,
+            "importe": 75.6
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 4.0,
+            "valor_unitario": 27.37,
+            "importe": 109.48
+          }
+        ],
+        "op_gravada": 185.08,
+        "igv": 33.31,
+        "total": 218.39
+      },
+      "lecturas": 2,
+      "id": "C0031",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 23.3,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "00021808",
+        "fecha_emision": "2026-03-22",
+        "fecha_vencimiento": "2026-04-21",
+        "emisor_ruc": "20129471507",
+        "emisor_razon_social": "Importaciones Kuélap E.I.R.L.",
+        "cliente_documento": "20316777920",
+        "cliente_nombre": "Inversiones Huáscar S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 12.0,
+            "valor_unitario": 441.59,
+            "importe": 5299.08
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 12.0,
+            "valor_unitario": 25.72,
+            "importe": 308.64
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 1.0,
+            "valor_unitario": 72.54,
+            "importe": 72.54
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 25.0,
+            "valor_unitario": 85.2,
+            "importe": 2130.0
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 1.0,
+            "valor_unitario": 42.63,
+            "importe": 42.63
+          },
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 20.0,
+            "valor_unitario": 1754.57,
+            "importe": 35091.4
+          }
+        ],
+        "op_gravada": 42944.29,
+        "igv": 7729.97,
+        "total": 50674.26
+      },
+      "lecturas": 2,
+      "id": "C0032",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 12.51,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "00069882",
+        "fecha_emision": "2026-11-21",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20007485141",
+        "emisor_razon_social": "Química Sipán S.A.C.",
+        "cliente_documento": "20634526065",
+        "cliente_nombre": "Importaciones Kuélap S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 3.0,
+            "valor_unitario": 32.19,
+            "importe": 96.57
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 4.0,
+            "valor_unitario": 18.72,
+            "importe": 74.88
+          }
+        ],
+        "op_gravada": 171.45,
+        "igv": 30.86,
+        "total": 202.31
+      },
+      "lecturas": 2,
+      "id": "C0033",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 15.59,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "72101",
+        "fecha_emision": "2026-02-03",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20049953144",
+        "emisor_razon_social": "Textiles Paracas S.A.",
+        "cliente_documento": "10444615155",
+        "cliente_nombre": "VARGAS CHÁVEZ HUGO",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 12.0,
+            "valor_unitario": 98.89,
+            "importe": 1186.68
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 10.0,
+            "valor_unitario": 40.28,
+            "importe": 402.8
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 12.0,
+            "valor_unitario": 108.82,
+            "importe": 1305.84
+          }
+        ],
+        "op_gravada": 2895.32,
+        "igv": 521.16,
+        "total": 3416.48
+      },
+      "lecturas": 2,
+      "id": "C0034",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 22.03,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "00010668",
+        "fecha_emision": "2026-07-24",
+        "fecha_vencimiento": "2026-09-07",
+        "emisor_ruc": "20069426698",
+        "emisor_razon_social": "Importaciones Kuélap S.A.C.",
+        "cliente_documento": "20949806554",
+        "cliente_nombre": "Logística Huascarán S.A.",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 6.0,
+            "valor_unitario": 29.32,
+            "importe": 175.92
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 1.0,
+            "valor_unitario": 260.51,
+            "importe": 260.51
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 20.0,
+            "valor_unitario": 7.33,
+            "importe": 146.6
+          }
+        ],
+        "op_gravada": 583.03,
+        "igv": 104.95,
+        "total": 687.98
+      },
+      "lecturas": 2,
+      "id": "C0035",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 24.31,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "0087699",
+        "fecha_emision": "2026-03-07",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20257978177",
+        "emisor_razon_social": "Inversiones Huáscar E.I.R.L.",
+        "cliente_documento": "10406956313",
+        "cliente_nombre": "MENDOZA ROJAS RAÚL",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 20.0,
+            "valor_unitario": 9.02,
+            "importe": 180.4
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 4.0,
+            "valor_unitario": 65.06,
+            "importe": 260.24
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 5.0,
+            "valor_unitario": 118.99,
+            "importe": 594.95
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 20.0,
+            "valor_unitario": 50.21,
+            "importe": 1004.2
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 1.0,
+            "valor_unitario": 14.73,
+            "importe": 14.73
+          },
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 1.0,
+            "valor_unitario": 74.84,
+            "importe": 74.84
+          }
+        ],
+        "op_gravada": 2129.36,
+        "igv": 383.28,
+        "total": 2512.64
+      },
+      "lecturas": 2,
+      "id": "C0036",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 24.97,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "0044664",
+        "fecha_emision": "2026-08-22",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20777854578",
+        "emisor_razon_social": "Ópticas Caral S.A.C.",
+        "cliente_documento": "10554836700",
+        "cliente_nombre": "CASTILLO CASTILLO HUGO",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 6.0,
+            "valor_unitario": 466.7,
+            "importe": 2800.2
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 5.0,
+            "valor_unitario": 20.59,
+            "importe": 102.95
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 4.0,
+            "valor_unitario": 199.51,
+            "importe": 798.04
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 2.0,
+            "valor_unitario": 24.86,
+            "importe": 49.72
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 10.0,
+            "valor_unitario": 5.78,
+            "importe": 57.8
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 1.0,
+            "valor_unitario": 31.58,
+            "importe": 31.58
+          }
+        ],
+        "op_gravada": 3840.29,
+        "igv": 691.25,
+        "total": 4531.54
+      },
+      "lecturas": 2,
+      "id": "C0037",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 31.64,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "00038768",
+        "fecha_emision": "2026-01-07",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20096428244",
+        "emisor_razon_social": "Tecnología Nazca S.A.",
+        "cliente_documento": "11593787",
+        "cliente_nombre": "Luis Torres Torres",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 1.0,
+            "valor_unitario": 90.16,
+            "importe": 90.16
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 25.0,
+            "valor_unitario": 20.92,
+            "importe": 523.0
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 25.0,
+            "valor_unitario": 37.73,
+            "importe": 943.25
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 5.0,
+            "valor_unitario": 73.79,
+            "importe": 368.95
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 20.0,
+            "valor_unitario": 463.55,
+            "importe": 9271.0
+          }
+        ],
+        "op_gravada": 11196.36,
+        "igv": 2015.34,
+        "total": 13211.7
+      },
+      "lecturas": 2,
+      "id": "C0038",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 30.66,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "6356",
+        "fecha_emision": "2026-02-08",
+        "fecha_vencimiento": "2026-04-09",
+        "emisor_ruc": "20594605510",
+        "emisor_razon_social": "Inversiones Huáscar S.A.",
+        "cliente_documento": "10662712529",
+        "cliente_nombre": "QUISPE PAREDES HUGO",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 1.0,
+            "valor_unitario": 230.62,
+            "importe": 230.62
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 1.0,
+            "valor_unitario": 292.65,
+            "importe": 292.65
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 6.0,
+            "valor_unitario": 19.76,
+            "importe": 118.56
+          }
+        ],
+        "op_gravada": 641.83,
+        "igv": 115.53,
+        "total": 757.36
+      },
+      "lecturas": 2,
+      "id": "C0039",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 17,
+      "campos_ok": 17,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 12.05,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "00027386",
+        "fecha_emision": "2026-05-17",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20906192277",
+        "emisor_razon_social": "Corporación Mistiana E.I.R.L.",
+        "cliente_documento": "20888302264",
+        "cliente_nombre": "Librería Vallejo S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 10.0,
+            "valor_unitario": 20.35,
+            "importe": 203.5
+          }
+        ],
+        "op_gravada": 203.5,
+        "igv": 36.63,
+        "total": 240.13
+      },
+      "lecturas": 2,
+      "id": "C0040",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 18.43,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B001",
+        "numero": "00006862",
+        "fecha_emision": "2026-07-28",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20183761251",
+        "emisor_razon_social": "Electrónica Machu Picchu S.A.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 6.0,
+            "valor_unitario": 1321.45,
+            "importe": 7928.7
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 25.0,
+            "valor_unitario": 79.47,
+            "importe": 1986.75
+          },
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 1.0,
+            "valor_unitario": 539.22,
+            "importe": 539.22
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 2.0,
+            "valor_unitario": 81.22,
+            "importe": 162.44
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 5.0,
+            "valor_unitario": 32.75,
+            "importe": 163.75
+          },
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 6.0,
+            "valor_unitario": 40.57,
+            "importe": 243.42
+          }
+        ],
+        "op_gravada": 11024.28,
+        "igv": 1984.37,
+        "total": 13008.65
+      },
+      "lecturas": 2,
+      "id": "C0041",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 18.01,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "00009935",
+        "fecha_emision": "2026-03-18",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20767526050",
+        "emisor_razon_social": "Textiles Paracas S.A.C.",
+        "cliente_documento": "10627732649",
+        "cliente_nombre": "NÚÑEZ MENDOZA MIGUEL",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 1.0,
+            "valor_unitario": 442.7,
+            "importe": 442.7
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 1.0,
+            "valor_unitario": 280.48,
+            "importe": 280.48
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 5.0,
+            "valor_unitario": 44.39,
+            "importe": 221.95
+          },
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 2.0,
+            "valor_unitario": 37.63,
+            "importe": 75.26
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 1.0,
+            "valor_unitario": 116.92,
+            "importe": 116.92
+          }
+        ],
+        "op_gravada": 1137.31,
+        "igv": 204.72,
+        "total": 1342.03
+      },
+      "lecturas": 2,
+      "id": "C0042",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 33,
+      "campos_ok": 33,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 9.19,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "00043801",
+        "fecha_emision": "2026-08-13",
+        "fecha_vencimiento": "2026-08-28",
+        "emisor_ruc": "20547733372",
+        "emisor_razon_social": "Inversiones Huáscar S.R.L.",
+        "cliente_documento": "20706016962",
+        "cliente_nombre": "Química Sipán S.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 4.0,
+            "valor_unitario": 120.51,
+            "importe": 482.04
+          },
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 5.0,
+            "valor_unitario": 2230.63,
+            "importe": 11153.15
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 20.0,
+            "valor_unitario": 13.0,
+            "importe": 260.0
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 1.0,
+            "valor_unitario": 407.94,
+            "importe": 407.94
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 20.0,
+            "valor_unitario": 121.93,
+            "importe": 2438.6
+          }
+        ],
+        "op_gravada": 14741.73,
+        "igv": 2658.51,
+        "total": 17395.24
+      },
+      "lecturas": 1,
+      "id": "C0043",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 41,
+      "campos_ok": 41,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 17.23,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "00027295",
+        "fecha_emision": "2026-08-25",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20669716975",
+        "emisor_razon_social": "Grupo Ucayali E.I.R.L.",
+        "cliente_documento": "20687078447",
+        "cliente_nombre": "Grupo Ucayali S.A.C.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 3.0,
+            "valor_unitario": 118.48,
+            "importe": 355.44
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 20.0,
+            "valor_unitario": 157.93,
+            "importe": 3158.6
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 3.0,
+            "valor_unitario": 233.39,
+            "importe": 700.17
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 25.0,
+            "valor_unitario": 28.45,
+            "importe": 711.25
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 1.0,
+            "valor_unitario": 21.81,
+            "importe": 21.81
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 1.0,
+            "valor_unitario": 34.73,
+            "importe": 34.73
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 4.0,
+            "valor_unitario": 58.38,
+            "importe": 233.52
+          }
+        ],
+        "op_gravada": 5215.52,
+        "igv": 938.79,
+        "total": 6154.31
+      },
+      "lecturas": 2,
+      "id": "C0044",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 17,
+      "campos_ok": 17,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 12.06,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "45281",
+        "fecha_emision": "2026-11-06",
+        "fecha_vencimiento": "2027-01-05",
+        "emisor_ruc": "20440252193",
+        "emisor_razon_social": "Ferretería El Misti S.R.L.",
+        "cliente_documento": "20245900474",
+        "cliente_nombre": "Tecnología Nazca S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 25.0,
+            "valor_unitario": 119.52,
+            "importe": 2988.0
+          }
+        ],
+        "op_gravada": 2988.0,
+        "igv": 537.84,
+        "total": 3525.84
+      },
+      "lecturas": 2,
+      "id": "C0045",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 13.86,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "0084569",
+        "fecha_emision": "2026-08-17",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20887454923",
+        "emisor_razon_social": "Química Sipán S.A.C.",
+        "cliente_documento": "76137504",
+        "cliente_nombre": "Raúl Salazar Ramírez",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 12.0,
+            "valor_unitario": 117.2,
+            "importe": 1406.4
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 20.0,
+            "valor_unitario": 26.31,
+            "importe": 526.2
+          }
+        ],
+        "op_gravada": 1932.6,
+        "igv": 347.87,
+        "total": 2280.47
+      },
+      "lecturas": 2,
+      "id": "C0046",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 14.92,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "00023237",
+        "fecha_emision": "2026-08-11",
+        "fecha_vencimiento": "2026-08-26",
+        "emisor_ruc": "20035247875",
+        "emisor_razon_social": "Librería Vallejo S.A.C.",
+        "cliente_documento": "10760434383",
+        "cliente_nombre": "FLORES PAREDES PEDRO",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 2.0,
+            "valor_unitario": 193.93,
+            "importe": 387.86
+          },
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 4.0,
+            "valor_unitario": 31.99,
+            "importe": 127.96
+          }
+        ],
+        "op_gravada": 515.82,
+        "igv": 92.85,
+        "total": 608.67
+      },
+      "lecturas": 2,
+      "id": "C0047",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 29,
+      "campos_ok": 29,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 8.3,
+      "observaciones": [
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "50269",
+        "fecha_emision": "2026-07-14",
+        "fecha_vencimiento": "2026-07-29",
+        "emisor_ruc": "20559328252",
+        "emisor_razon_social": "Química Sipán S.R.L.",
+        "cliente_documento": "20237628722",
+        "cliente_nombre": "Comercial Pacífico Sur S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Silla ergonómica giratoria",
+            "cantidad": 6.0,
+            "valor_unitario": 506.85,
+            "importe": 3041.1
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 25.0,
+            "valor_unitario": 37.18,
+            "importe": 929.5
+          },
+          {
+            "descripcion": "Router inalámbrico AC1200",
+            "cantidad": 2.0,
+            "valor_unitario": 168.18,
+            "importe": 336.36
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 89.01,
+            "importe": 89.01
+          }
+        ],
+        "op_gravada": 4395.97,
+        "igv": 791.27,
+        "total": 5188.24
+      },
+      "lecturas": 1,
+      "id": "C0048",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 29,
+      "campos_ok": 29,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 17.0,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F002",
+        "numero": "0037256",
+        "fecha_emision": "2026-04-05",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20431357721",
+        "emisor_razon_social": "Importaciones Kuélap S.A.C.",
+        "cliente_documento": "20811462030",
+        "cliente_nombre": "Corporación Mistiana S.A.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 4.0,
+            "valor_unitario": 94.24,
+            "importe": 376.96
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 2.0,
+            "valor_unitario": 26.81,
+            "importe": 53.62
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 6.0,
+            "valor_unitario": 99.57,
+            "importe": 597.42
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 36.02,
+            "importe": 36.02
+          }
+        ],
+        "op_gravada": 1064.02,
+        "igv": 191.52,
+        "total": 1255.54
+      },
+      "lecturas": 2,
+      "id": "C0049",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 12.22,
+      "observaciones": [
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "00024044",
+        "fecha_emision": "2026-08-25",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20611211687",
+        "emisor_razon_social": "Suministros Chavín S.A.C.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 4.0,
+            "valor_unitario": 136.07,
+            "importe": 544.28
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 6.0,
+            "valor_unitario": 66.2,
+            "importe": 397.2
+          }
+        ],
+        "op_gravada": 941.48,
+        "igv": 169.47,
+        "total": 1113.45
+      },
+      "lecturas": 1,
+      "id": "C0050",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 25,
+      "campos_ok": 25,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 6.17,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "00018833",
+        "fecha_emision": "2026-06-11",
+        "fecha_vencimiento": "2026-07-26",
+        "emisor_ruc": "20684203402",
+        "emisor_razon_social": "Servicios Paracas S.A.",
+        "cliente_documento": "10119070142",
+        "cliente_nombre": "VARGAS CASTILLO ROSA",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 25.0,
+            "valor_unitario": 135.4,
+            "importe": 3385.0
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 6.0,
+            "valor_unitario": 18.5,
+            "importe": 111.0
+          },
+          {
+            "descripcion": "Papel bond A4 75 g (millar)",
+            "cantidad": 3.0,
+            "valor_unitario": 30.39,
+            "importe": 91.17
+          }
+        ],
+        "op_gravada": 3587.17,
+        "igv": 646.19,
+        "total": 4232.86
+      },
+      "lecturas": 1,
+      "id": "C0051",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 19.42,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "43246",
+        "fecha_emision": "2026-11-05",
+        "fecha_vencimiento": "2027-01-04",
+        "emisor_ruc": "20613249657",
+        "emisor_razon_social": "Distribuidora Andina del Norte S.R.L.",
+        "cliente_documento": "20307001536",
+        "cliente_nombre": "Química Sipán S.A.C.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 10.0,
+            "valor_unitario": 25.82,
+            "importe": 258.2
+          },
+          {
+            "descripcion": "Licencia antivirus 1 año",
+            "cantidad": 10.0,
+            "valor_unitario": 148.6,
+            "importe": 1486.0
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 2.0,
+            "valor_unitario": 49.32,
+            "importe": 98.64
+          },
+          {
+            "descripcion": "Instalación de punto de red",
+            "cantidad": 12.0,
+            "valor_unitario": 70.57,
+            "importe": 846.84
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 1.0,
+            "valor_unitario": 26.86,
+            "importe": 26.86
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 1.0,
+            "valor_unitario": 155.92,
+            "importe": 155.92
+          },
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 4.0,
+            "valor_unitario": 23.89,
+            "importe": 95.56
+          },
+          {
+            "descripcion": "Monitor 24 pulgadas",
+            "cantidad": 1.0,
+            "valor_unitario": 784.53,
+            "importe": 784.53
+          }
+        ],
+        "op_gravada": 3752.55,
+        "igv": 675.46,
+        "total": 4428.01
+      },
+      "lecturas": 2,
+      "id": "C0052",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 17,
+      "campos_ok": 17,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 7.86,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B003",
+        "numero": "0075381",
+        "fecha_emision": "2026-05-20",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20297507771",
+        "emisor_razon_social": "Química Sipán S.A.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 1.0,
+            "valor_unitario": 332.03,
+            "importe": 332.03
+          }
+        ],
+        "op_gravada": 332.03,
+        "igv": 69.77,
+        "total": 391.8
+      },
+      "lecturas": 1,
+      "id": "C0053",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 29,
+      "campos_ok": 29,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 16.61,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F001",
+        "numero": "00044456",
+        "fecha_emision": "2026-07-13",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20651703361",
+        "emisor_razon_social": "Química Sipán S.A.",
+        "cliente_documento": "20228085694",
+        "cliente_nombre": "Comercial Pacífico Sur E.I.R.L.",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Lapicero azul (caja x 50)",
+            "cantidad": 12.0,
+            "valor_unitario": 7.22,
+            "importe": 86.64
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 20.0,
+            "valor_unitario": 110.04,
+            "importe": 2200.8
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 1.0,
+            "valor_unitario": 53.13,
+            "importe": 53.13
+          },
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 3.0,
+            "valor_unitario": 2.76,
+            "importe": 8.28
+          }
+        ],
+        "op_gravada": 2348.85,
+        "igv": 422.79,
+        "total": 2771.64
+      },
+      "lecturas": 2,
+      "id": "C0054",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 17,
+      "campos_ok": 17,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 13.3,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "50332",
+        "fecha_emision": "2026-11-08",
+        "fecha_vencimiento": "2027-01-07",
+        "emisor_ruc": "20857104243",
+        "emisor_razon_social": "Muebles Colca E.I.R.L.",
+        "cliente_documento": "20275560341",
+        "cliente_nombre": "Textiles Paracas S.R.L.",
+        "moneda": "USD",
+        "items": [
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 2.0,
+            "valor_unitario": 9.92,
+            "importe": 19.84
+          }
+        ],
+        "op_gravada": 19.84,
+        "igv": 3.57,
+        "total": 23.41
+      },
+      "lecturas": 2,
+      "id": "C0055",
+      "nivel": "foto",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 37,
+      "campos_ok": 37,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 32.78,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "00072187",
+        "fecha_emision": "2026-05-24",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20864223860",
+        "emisor_razon_social": "Textiles Paracas S.A.C.",
+        "cliente_documento": null,
+        "cliente_nombre": "CLIENTES VARIOS",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Cable HDMI 2 m",
+            "cantidad": 2.0,
+            "valor_unitario": 23.93,
+            "importe": 47.86
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 2.0,
+            "valor_unitario": 21.27,
+            "importe": 42.54
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 20.0,
+            "valor_unitario": 511.23,
+            "importe": 10224.6
+          },
+          {
+            "descripcion": "Memoria USB 64 GB",
+            "cantidad": 20.0,
+            "valor_unitario": 39.97,
+            "importe": 799.4
+          },
+          {
+            "descripcion": "Audífonos con micrófono",
+            "cantidad": 2.0,
+            "valor_unitario": 91.73,
+            "importe": 183.46
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 1.0,
+            "valor_unitario": 13.31,
+            "importe": 13.31
+          }
+        ],
+        "op_gravada": 11311.17,
+        "igv": 2036.01,
+        "total": 13347.18
+      },
+      "lecturas": 2,
+      "id": "C0056",
+      "nivel": "foto",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 21,
+      "campos_ok": 21,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 6.55,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B001",
+        "numero": "00001675",
+        "fecha_emision": "2026-01-14",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20249007511",
+        "emisor_razon_social": "Comercial Pacifico Sur S.R.L.",
+        "cliente_documento": "73596485",
+        "cliente_nombre": "Carmen Torres Núñez",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Calculadora científica",
+            "cantidad": 6.0,
+            "valor_unitario": 98.37,
+            "importe": 590.22
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 1.0,
+            "valor_unitario": 26.96,
+            "importe": 26.96
+          }
+        ],
+        "op_gravada": 617.18,
+        "igv": 112.09,
+        "total": 728.27
+      },
+      "lecturas": 1,
+      "id": "C0057",
+      "nivel": "limpia",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 29,
+      "campos_ok": 29,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": true,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 15.97,
+      "observaciones": [
+        "lecturas-distintas"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F003",
+        "numero": "83435",
+        "fecha_emision": "2026-08-29",
+        "fecha_vencimiento": "2026-10-13",
+        "emisor_ruc": "20589204205",
+        "emisor_razon_social": "Química Sipán S.A.",
+        "cliente_documento": "20486071967",
+        "cliente_nombre": "Importaciones Kuélap S.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 2.0,
+            "valor_unitario": 72.77,
+            "importe": 145.54
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 2.0,
+            "valor_unitario": 17.15,
+            "importe": 34.3
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 1.0,
+            "valor_unitario": 8.06,
+            "importe": 8.06
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 1.0,
+            "valor_unitario": 341.97,
+            "importe": 341.97
+          }
+        ],
+        "op_gravada": 529.87,
+        "igv": 95.38,
+        "total": 625.25
+      },
+      "lecturas": 2,
+      "id": "C0058",
+      "nivel": "limpia",
+      "tipo": "FACTURA"
+    },
+    {
+      "errores": [],
+      "campos": 41,
+      "campos_ok": 41,
+      "exacto": true,
+      "estado": "VALIDADO",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": false,
+      "inconsistente_detectado": false,
+      "segundos": 17.42,
+      "observaciones": [],
+      "obtenido": {
+        "tipo": "BOLETA",
+        "serie": "B010",
+        "numero": "00010771",
+        "fecha_emision": "2026-07-20",
+        "fecha_vencimiento": null,
+        "emisor_ruc": "20734813274",
+        "emisor_razon_social": "Muebles Colca S.R.L.",
+        "cliente_documento": "94864026",
+        "cliente_nombre": "Pedro Flores Castillo",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Engrapador metálico",
+            "cantidad": 10.0,
+            "valor_unitario": 29.17,
+            "importe": 291.7
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 2.0,
+            "valor_unitario": 5.4,
+            "importe": 10.8
+          },
+          {
+            "descripcion": "Mouse óptico USB",
+            "cantidad": 2.0,
+            "valor_unitario": 28.97,
+            "importe": 57.94
+          },
+          {
+            "descripcion": "Cartucho de tinta negro",
+            "cantidad": 10.0,
+            "valor_unitario": 64.33,
+            "importe": 643.3
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 1.0,
+            "valor_unitario": 168.29,
+            "importe": 168.29
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 2.0,
+            "valor_unitario": 18.59,
+            "importe": 37.18
+          },
+          {
+            "descripcion": "Disco SSD 1 TB",
+            "cantidad": 3.0,
+            "valor_unitario": 416.25,
+            "importe": 1248.75
+          }
+        ],
+        "op_gravada": 2457.96,
+        "igv": 442.43,
+        "total": 2900.39
+      },
+      "lecturas": 2,
+      "id": "C0059",
+      "nivel": "escaneada",
+      "tipo": "BOLETA"
+    },
+    {
+      "errores": [],
+      "campos": 45,
+      "campos_ok": 45,
+      "exacto": true,
+      "estado": "REVISAR",
+      "silencioso": false,
+      "falsa_alarma": false,
+      "inconsistente": true,
+      "inconsistente_detectado": true,
+      "segundos": 11.4,
+      "observaciones": [
+        "igv-no-cuadra",
+        "total-no-cuadra"
+      ],
+      "obtenido": {
+        "tipo": "FACTURA",
+        "serie": "F010",
+        "numero": "0036019",
+        "fecha_emision": "2026-06-16",
+        "fecha_vencimiento": "2026-07-31",
+        "emisor_ruc": "20073929238",
+        "emisor_razon_social": "Inversiones Huáscar E.I.R.L.",
+        "cliente_documento": "20157438906",
+        "cliente_nombre": "Grupo Ucayali E.I.R.L.",
+        "moneda": "PEN",
+        "items": [
+          {
+            "descripcion": "Tóner HP 85A compatible",
+            "cantidad": 2.0,
+            "valor_unitario": 119.07,
+            "importe": 238.14
+          },
+          {
+            "descripcion": "Servicio de mantenimiento preventivo",
+            "cantidad": 5.0,
+            "valor_unitario": 560.14,
+            "importe": 2800.7
+          },
+          {
+            "descripcion": "Proyector multimedia",
+            "cantidad": 5.0,
+            "valor_unitario": 1429.61,
+            "importe": 7148.05
+          },
+          {
+            "descripcion": "Cinta de embalaje x 6",
+            "cantidad": 25.0,
+            "valor_unitario": 15.74,
+            "importe": 393.5
+          },
+          {
+            "descripcion": "Escritorio melamina 1.20 m",
+            "cantidad": 10.0,
+            "valor_unitario": 700.59,
+            "importe": 7005.9
+          },
+          {
+            "descripcion": "Archivador palanca",
+            "cantidad": 12.0,
+            "valor_unitario": 10.65,
+            "importe": 127.8
+          },
+          {
+            "descripcion": "Teclado multimedia",
+            "cantidad": 5.0,
+            "valor_unitario": 27.3,
+            "importe": 136.5
+          },
+          {
+            "descripcion": "Estabilizador 1000 VA",
+            "cantidad": 2.0,
+            "valor_unitario": 94.36,
+            "importe": 188.72
+          }
+        ],
+        "op_gravada": 18039.31,
+        "igv": 3257.08,
+        "total": 21286.39
+      },
+      "lecturas": 1,
+      "id": "C0060",
+      "nivel": "escaneada",
+      "tipo": "FACTURA"
+    }
+  ],
+  "resumen_una_lectura": {
+    "docs": 60,
+    "precision_campos": 0.999,
+    "docs_exactos": 0.9667,
+    "automatizados": 0.8333,
+    "errores_silenciosos": 2,
+    "confiabilidad_validados": 0.96,
+    "falsas_alarmas": 0,
+    "inconsistentes_detectados": "10/10",
+    "errores_api": 0,
+    "por_nivel": {
+      "limpia": {
+        "docs": 24,
+        "campos": 0.9986,
+        "exactos": 0.9583
+      },
+      "escaneada": {
+        "docs": 25,
+        "campos": 1.0,
+        "exactos": 1.0
+      },
+      "foto": {
+        "docs": 11,
+        "campos": 0.9971,
+        "exactos": 0.9091
+      }
+    },
+    "campos_con_mas_errores": {
+      "descripcion": 2
+    },
+    "segundos_p50": 18.12,
+    "segundos_p95": 31.84
+  }
+}

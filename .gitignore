@@ -1,0 +1,44 @@
+# Entorno y secretos
+.venv/
+venv/
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Base de ventas ficticia (se genera con scripts/crear_datos.py)
+datos/*.db
+
+# Front
+node_modules/
+dist/
+
+# Editores / sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Comprobantes generados y carpetas de trabajo de n8n (se generan con scripts/generar_comprobantes.py)
+datos/comprobantes/
+entrada/*
+procesados/*
+revisar/*
+salida/*
+!entrada/.gitkeep
+!procesados/.gitkeep
+!revisar/.gitkeep
+!salida/.gitkeep
+n8n/datos/
+archivos/
+
+# Salida de consola de las evals (los resultados quedan en evals/resultados/)
+evals/log_*.txt
+
+# Skills de diseño instaladas para Claude (impeccable, emil): herramientas locales, no son parte del proyecto
+front/.claude/
+front/skills-lock.json
